@@ -1,8 +1,13 @@
-import type { ReactNode } from "react";
-import { NavLink } from "react-router-dom";
+import { useEffect, type ReactNode } from "react";
+import { NavLink, useLocation } from "react-router-dom";
 import { BrandLink } from "./Logo";
 
 export function Layout({ children }: { children: ReactNode }) {
+  const { pathname } = useLocation();
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+
   return (
     <div className="app-shell">
       <header className="topbar">
@@ -12,6 +17,7 @@ export function Layout({ children }: { children: ReactNode }) {
             Home
           </NavLink>
           <NavLink to="/assess">Visual check</NavLink>
+          <NavLink to="/ask">Ask</NavLink>
           <NavLink to="/about">About</NavLink>
         </nav>
       </header>

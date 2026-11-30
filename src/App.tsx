@@ -1,6 +1,7 @@
 import { Navigate, Route, Routes } from "react-router-dom";
 import { Layout } from "./components/Layout";
 import { AboutPage } from "./pages/AboutPage";
+import { AskPage } from "./pages/AskPage";
 import { AssessPage } from "./pages/AssessPage";
 import { ConditionPage } from "./pages/ConditionPage";
 import { HomePage } from "./pages/HomePage";
@@ -13,6 +14,7 @@ export default function App() {
         <Route path="/" element={<HomePage />} />
         <Route path="/search" element={<SearchPage />} />
         <Route path="/assess" element={<AssessPage />} />
+        <Route path="/ask" element={<AskPage />} />
         <Route path="/about" element={<AboutPage />} />
         <Route path="/condition/:id/:tone" element={<ConditionPage />} />
         <Route path="/condition/:id" element={<ConditionPage />} />
