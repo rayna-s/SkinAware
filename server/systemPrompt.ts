@@ -1,5 +1,5 @@
-import { CONDITIONS } from "../src/data/conditions";
-import { MAX_SUGGESTIONS } from "../src/lib/chatContract";
+import { CONDITIONS } from "../src/data/conditions.js";
+import { MAX_SUGGESTIONS } from "../src/lib/chatContract.js";
 
 export const CONDITION_IDS = CONDITIONS.map((condition) => condition.id);
 

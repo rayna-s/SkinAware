@@ -1,4 +1,4 @@
-import { RESPONSE_SCHEMA, SYSTEM_PROMPT } from "./systemPrompt";
+import { RESPONSE_SCHEMA, SYSTEM_PROMPT } from "./systemPrompt.js";
 
 export const OPENAI_URL = "https://api.openai.com/v1/chat/completions";
 export const DEFAULT_MODEL = "gpt-4o-mini";

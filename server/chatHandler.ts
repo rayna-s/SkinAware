@@ -1,13 +1,13 @@
-import { CONDITION_BY_ID } from "../src/data/conditions";
+import { CONDITION_BY_ID } from "../src/data/conditions.js";
 import {
   MAX_MESSAGE_CHARS,
   MAX_SUGGESTIONS,
   type ChatResponse,
   type ChatSuggestion,
-} from "../src/lib/chatContract";
-import { matchDescription } from "../src/lib/describe";
-import { askOpenAI, DEFAULT_MODEL, UpstreamError } from "./openai";
-import { createRateLimiter, type RateLimiter } from "./rateLimit";
+} from "../src/lib/chatContract.js";
+import { matchDescription } from "../src/lib/describe.js";
+import { askOpenAI, DEFAULT_MODEL, UpstreamError } from "./openai.js";
+import { createRateLimiter, type RateLimiter } from "./rateLimit.js";
 
 export const MAX_BODY_BYTES = 4096;
 const MAX_REPLY_CHARS = 1200;

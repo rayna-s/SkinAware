@@ -1,5 +1,5 @@
-import { CONDITIONS } from "../data/conditions";
-import type { Condition, SkinTone } from "../types";
+import { CONDITIONS } from "../data/conditions.js";
+import type { Condition, SkinTone } from "../types.js";
 
 export interface AssessmentAnswers {
   tone: SkinTone | null;

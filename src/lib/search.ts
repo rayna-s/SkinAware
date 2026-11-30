@@ -1,5 +1,5 @@
-import { CONDITIONS } from "../data/conditions";
-import { SKIN_TONES, type SkinTone } from "../types";
+import { CONDITIONS } from "../data/conditions.js";
+import { SKIN_TONES, type SkinTone } from "../types.js";
 
 export interface ParsedQuery {
   raw: string;

@@ -1,7 +1,7 @@
-import { CONDITIONS } from "../data/conditions";
-import { scoreAssessment, type AssessmentAnswers } from "./assess";
-import { detectTone } from "./search";
-import type { SkinTone } from "../types";
+import { CONDITIONS } from "../data/conditions.js";
+import { scoreAssessment, type AssessmentAnswers } from "./assess.js";
+import { detectTone } from "./search.js";
+import type { SkinTone } from "../types.js";
 
 export interface DescriptionMatch {
   id: string;
