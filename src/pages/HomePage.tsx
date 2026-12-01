@@ -34,6 +34,14 @@ export function HomePage() {
             point you to the closest reference plates — and flag emergencies.
           </p>
         </Link>
+        <Link className="note-card ask-card" to="/ask">
+          <p className="kicker">Prefer to describe it?</p>
+          <h2>Ask SkinAware</h2>
+          <p>
+            Type what you are seeing and get possible SkinAware pages to
+            compare against. Not a diagnosis.
+          </p>
+        </Link>
         <div className="note-card">
           <p className="kicker">How to search</p>
           <h2>Condition + tone</h2>
